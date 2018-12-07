@@ -1,10 +1,21 @@
 Bonvenon al la vikio de la traduko de "la libro"!
 
-# Funckio de la projekto
+# Konduko de la projekto
 
 Kiel iuj aliaj tradukaj projektoj – ekzemple, [la Korean tradukprojekton](https://github.com/rinthel/rust-lang-book-ko)) – ĉi tiu uzas la celan lingvon, tio estas Esperanto kiel ĉefa laborlingvo.
 
 Biletoj povas esti redaktita ajnlingve, sed devus ĉiam celi proponi tradukoj, do aliaj Esperantistoj povas sekvi ilin.
+
+Konsentite, tio havas multe da avantaĝoj:
+  - donas okazon praktiki esperanton en projekto-konduko pri malalta temoj ;
+  - eĉ nepartoprenantaj kiuj nur volas dokumenti pri Rust, aŭ pli ĝenerale pri sistemaj programlingvoj havos pli da materialo rekte havebla por progresi tute esperante ;
+  - havi sufiĉan komprena-nivelon por traduki el Angla ne necese signifas ke oni havas sufiĉe bona nivelo por esprimi sian ideojn, problemojn kaj tiel plu.
+  - se esperantistoj kiuj volas demandi esperante ion ajn pri Rust, vi pli klare vidu ke tie estas bona ejo se ĉiu estas esprimata esperante.
+
+Konsentite, tio ankaŭ havas kelkajn malavantaĝojn:
+  - tradukistoj kiuj celas aliajn lingvojn kaj ne parolas esperanton sed sufiĉe bone komprenas Anglan ne povas profiti de la informoj komunikitaj en la biletoj.
+
+La projekto do prenas la decido de uzi Esperanton ĉie kie ĝi estas ebla, eĉ kun klare identigitaj etaj  malavantaĝoj.
 
 # Utilaj iloj kaj ligoj
 
