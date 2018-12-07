@@ -12,3 +12,5 @@ Teamoj:
    - https://www.transifex.com/kertase/2018-rust-book/
    - https://github.com/rust-lang-de/rustbook-de
    - https://rust-lang-de.github.io/rustbook-de/
+ - Franca teamo
+   - [Procedo de traduko](https://github.com/quadrifoglio/rust-book-fr/blob/e43fbd00ec37c409b760aa91637261b938505c37/second-edition/TRANSLATING.md)
