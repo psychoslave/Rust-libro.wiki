@@ -1,5 +1,11 @@
 Bonvenon al la vikio de la traduko de "la libro"!
 
+# Funckio de la projekto
+
+Kiel iuj aliaj tradukaj projektoj – ekzemple, [la Korean tradukprojekton](https://github.com/rinthel/rust-lang-book-ko)) – ĉi tiu uzas la celan lingvon, tio estas Esperanto kiel ĉefa laborlingvo.
+
+Biletoj povas esti redaktita ajnlingve, sed devus ĉiam celi proponi tradukoj, do aliaj Esperantistoj povas sekvi ilin.
+
 # Utilaj iloj kaj ligoj
 
 Tiu sekcio kunigas ilojn kaj konsiloj nuzeblajn por asisti traduko, kaj ligo al verkoj de [aliaj traduk-teamoj](https://github.com/rust-lang/book/issues?q=is%3Aopen+is%3Aissue+label%3ATranslations).
