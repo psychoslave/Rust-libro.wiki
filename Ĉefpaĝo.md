@@ -2,7 +2,7 @@ Bonvenon al la vikio de la traduko de "la libro"!
 
 # Konduko de la projekto
 
-Kiel iuj aliaj tradukaj projektoj – ekzemple, [la Korean tradukprojekton](https://github.com/rinthel/rust-lang-book-ko)) – ĉi tiu uzas la celan lingvon, tie Esperanto, kiel ĉefa laborlingvo.
+Kiel iuj aliaj tradukaj projektoj – ekzemple, [la Korean tradukprojekton](https://github.com/rinthel/rust-lang-book-ko) – ĉi tiu uzas la celan lingvon, tie Esperanto, kiel ĉefa laborlingvo.
 
 Biletoj povas esti redaktita ajnlingve, sed devus ĉiam celi proponi tradukoj, do aliaj Esperantistoj povas sekvi ilin.
 
