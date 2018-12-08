@@ -17,6 +17,10 @@ Konsentite, tio ankaŭ havas kelkajn malavantaĝojn:
 
 La projekto do prenas la decidon de uzi Esperanton ĉie kie ĝi estas ebla, malgraŭ la klare antaŭe identigitaj etaj  malavantaĝoj.
 
+# Konvencioj pri la traduko
+
+Traduko tie celas bona integrado al la kulturo de Esperanto. Ekzemple, la libro referas al paroloj de kutima kanzono. Tiam oni pli taŭge uzos klasikan esperantan  kanzonon, kiuj respondas al la ilustrado de la celata temo.
+
 # Utilaj iloj kaj ligoj
 
 Tiu sekcio kunigas ilojn kaj konsilojn, kiuj estas uzeblaj por asisti traduko, kaj ligojn al verkoj de [aliaj traduk-teamoj](https://github.com/rust-lang/book/issues?q=is%3Aopen+is%3Aissue+label%3ATranslations).
