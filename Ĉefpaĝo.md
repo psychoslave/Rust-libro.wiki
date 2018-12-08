@@ -27,6 +27,7 @@ Tiu sekcio kunigas ilojn kaj konsilojn, kiuj estas uzeblaj por asisti traduko, k
 
 Ĝenerala rimedoj:
   - [Apendica fonto de tradukoj en ĉefa Git-a deponejo](https://github.com/rust-lang/book/blob/master/src/appendix-06-translation.md)
+  - [Bileto kiu anoncis la kreon de tiu projekto de traduko de projekto de la libro pri Rust](https://github.com/rust-lang/book/issues/1665) 
 
 Teamoj:
  - Franca teamo
