@@ -2,7 +2,7 @@ Bonvenon al la vikio de la traduko de "la libro"!
 
 # Konduko de la projekto
 
-Kiel iuj aliaj tradukaj projektoj – ekzemple, [la Korean tradukprojekton](https://github.com/rinthel/rust-lang-book-ko)) – ĉi tiu uzas la celan lingvon, tio estas Esperanto kiel ĉefa laborlingvo.
+Kiel iuj aliaj tradukaj projektoj – ekzemple, [la Korean tradukprojekton](https://github.com/rinthel/rust-lang-book-ko)) – ĉi tiu uzas la celan lingvon, tie Esperanto, kiel ĉefa laborlingvo.
 
 Biletoj povas esti redaktita ajnlingve, sed devus ĉiam celi proponi tradukoj, do aliaj Esperantistoj povas sekvi ilin.
 
@@ -15,13 +15,14 @@ Konsentite, tio havas multe da avantaĝoj:
 Konsentite, tio ankaŭ havas kelkajn malavantaĝojn:
   - tradukistoj kiuj celas aliajn lingvojn kaj ne parolas esperanton sed sufiĉe bone komprenas Anglan ne povas profiti de la informoj komunikitaj en la biletoj.
 
-La projekto do prenas la decido de uzi Esperanton ĉie kie ĝi estas ebla, eĉ kun klare identigitaj etaj  malavantaĝoj.
+La projekto do prenas la decidon de uzi Esperanton ĉie kie ĝi estas ebla, malgraŭ la klare antaŭe identigitaj etaj  malavantaĝoj.
 
 # Utilaj iloj kaj ligoj
 
-Tiu sekcio kunigas ilojn kaj konsiloj nuzeblajn por asisti traduko, kaj ligo al verkoj de [aliaj traduk-teamoj](https://github.com/rust-lang/book/issues?q=is%3Aopen+is%3Aissue+label%3ATranslations).
+Tiu sekcio kunigas ilojn kaj konsilojn, kiuj estas uzeblaj por asisti traduko, kaj ligojn al verkoj de [aliaj traduk-teamoj](https://github.com/rust-lang/book/issues?q=is%3Aopen+is%3Aissue+label%3ATranslations).
 
-[Apendica fonto de tradukoj en ĉefa Git-a deponejo](https://github.com/rust-lang/book/blob/master/src/appendix-06-translation.md)
+Ĝenerala rimedoj:
+  - [Apendica fonto de tradukoj en ĉefa Git-a deponejo](https://github.com/rust-lang/book/blob/master/src/appendix-06-translation.md)
 
 Teamoj:
  - Franca teamo
