@@ -20,14 +20,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | ownership | propreco | |
 | pointer (ptr) | izo | adresmontrilo, indikilo, izilo, montrilo, referenco |
 | program, software | elordono | programo, softvaro |
-| stack | stako |
-| value | kiomo | statigo,
-gaŭĝigo,
-kalkuligo,
-komputigo,
-kvanto,
-nunigo,
-taksigo,
-valoro, |
+| stack | stako | |
+| value | kiomo | statigo, gaŭĝigo, kalkuligo, komputigo, kvanto, nunigo, taksigo, valoro |
 | void | vaka | |
 |=======
