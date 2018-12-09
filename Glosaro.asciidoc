@@ -12,6 +12,8 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | directory | datenujaro | dosio, dosierujo |
 | file | datenujo | dosiero |
 | length (len) | longo |
+| nil, null [type] |vakua | 
+| nil, null [value] | seniom |
 | ownership | propreco |
 | pointer (ptr) | izo | adresmontrilo, indikilo, izilo, montrilo, referenco |
 | value | kiomo | statigo,
@@ -22,4 +24,5 @@ kvanto,
 nunigo,
 taksigo,
 valoro, |
+| void | vaka |
 |=======
