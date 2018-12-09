@@ -12,6 +12,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | directory | datenujaro | dosio, dosierujo |
 | file | datenujo | dosiero |
 | length (len) | longo |
+| manage [memory] | estri | direkti, komandi, mastri | 
 | nil, null [type] |vakua | 
 | nil, null [value] | seniom |
 | ownership | propreco |
