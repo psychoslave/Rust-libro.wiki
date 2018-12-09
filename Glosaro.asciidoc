@@ -9,6 +9,7 @@ Ofte estas alternativaj uzeblaj termoj, kiuj estas tute valida. Estas bona refer
 | directory | datenujaro | dosio, dosierujo |
 | file | datenujo | dosiero |
 | ownership | propreco |
+| pointer (ptr) | izo | adresmontrilo, indikilo, izilo, montrilo, referenco
 | value | kiomo | statigo
 gaŭĝigo
 kalkuligo
