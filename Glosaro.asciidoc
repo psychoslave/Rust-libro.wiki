@@ -8,15 +8,15 @@ Ofte estas alternativaj uzeblaj termoj, kiuj estas tute valida. Estas bona refer
 | data | dateno | datumo |
 | directory | datenujaro | dosio, dosierujo |
 | file | datenujo | dosiero |
+| length (len) | longo |
 | ownership | propreco |
-| pointer (ptr) | izo | adresmontrilo, indikilo, izilo, montrilo, referenco
-| value | kiomo | statigo
-gaŭĝigo
-kalkuligo
-kiomo
-komputigo
-kvanto
-nunigo
-taksigo
-valoro |
+| pointer (ptr) | izo | adresmontrilo, indikilo, izilo, montrilo, referenco |
+| value | kiomo | statigo,
+gaŭĝigo,
+kalkuligo,
+komputigo,
+kvanto,
+nunigo,
+taksigo,
+valoro, |
 |=======
