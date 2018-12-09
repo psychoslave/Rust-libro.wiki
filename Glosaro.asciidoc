@@ -5,6 +5,7 @@ Ofte estas alternativaj uzeblaj termoj, kiuj estas tute valida. Estas bona refer
 [frame="topbot",options="header"]
 |=======
 | Angla termo (specifa kunteksto) | Elekta esperanta termo | Sinonimoj
+
 | data | dateno | datumo |
 | directory | datenujaro | dosio, dosierujo |
 | file | datenujo | dosiero |
