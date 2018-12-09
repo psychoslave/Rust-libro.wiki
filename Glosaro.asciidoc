@@ -12,6 +12,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | data | dateno | datumo |
 | directory | datenujaro | dosio, dosierujo |
 | file | datenujo | dosiero |
+| heap [memory] |  | amaso, staplo |
 | length (len) | longo |
 | manage [memory] | estri | direkti, komandi, mastri | 
 | nil, null [type] |vakua | 
@@ -19,6 +20,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | ownership | propreco |
 | pointer (ptr) | izo | adresmontrilo, indikilo, izilo, montrilo, referenco |
 | program, software | elordono | programo, softvaro |
+| stack | stako |
 | value | kiomo | statigo,
 gaŭĝigo,
 kalkuligo,
