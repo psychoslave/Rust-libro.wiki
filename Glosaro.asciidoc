@@ -16,6 +16,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | nil, null [value] | seniom |
 | ownership | propreco |
 | pointer (ptr) | izo | adresmontrilo, indikilo, izilo, montrilo, referenco |
+| program, software | elordono | programo, softvaro |
 | value | kiomo | statigo,
 gaŭĝigo,
 kalkuligo,
