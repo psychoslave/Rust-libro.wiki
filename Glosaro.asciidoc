@@ -9,6 +9,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | Angla termo (specifa kunteksto) | Elekta esperanta termo | Sinonimoj |
 | allocate | asigni | okupi |
 | capacity | | kapacito? |
+| compile time | gentempe |
 | data | dateno | datumo |
 | developer | disvolvisto | |
 | directory | datenujaro | dosio, dosierujo |
@@ -22,6 +23,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | pointer (ptr) | izo | adresmontrilo, indikilo, izilo, montrilo, referenco |
 | program, software | elordono | programo, softvaro |
 | programming language | elordonalingvo | programlingvo |
+| run time | rultempe | |
 | stack | stako | |
 | value | kiomo | statigo, gaŭĝigo, kalkuligo, komputigo, kvanto, nunigo, taksigo, valoro |
 | void | vaka | |
