@@ -12,7 +12,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | data | dateno | datumo |
 | directory | datenujaro | dosio, dosierujo |
 | file | datenujo | dosiero |
-| heap [memory] |  | akumulo, amaso, staplo |
+| heap [memory] |  | akumulo, amaso, demetejo, staplo |
 | length (len) | longo |
 | manage [memory] | estri | direkti, komandi, mastri | 
 | nil, null [type] |vakua | 
