@@ -10,6 +10,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | allocate | asigni | okupi |
 | capacity | | kapacito? |
 | data | dateno | datumo |
+| developer | disvolvisto | |
 | directory | datenujaro | dosio, dosierujo |
 | file | datenujo | dosiero |
 | heap [memory] |  | akumulo, amaso, demetejo, dinamika memorareo, staplo |
@@ -20,6 +21,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | ownership | propreco | |
 | pointer (ptr) | izo | adresmontrilo, indikilo, izilo, montrilo, referenco |
 | program, software | elordono | programo, softvaro |
+| programming language | elordonalingvo | programlingvo |
 | stack | stako | |
 | value | kiomo | statigo, gaŭĝigo, kalkuligo, komputigo, kvanto, nunigo, taksigo, valoro |
 | void | vaka | |
