@@ -19,7 +19,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | manage [memory] | estri | direkti, komandi, mastri | 
 | nil, null [type] |vakua | | 
 | nil, null [value] | seniom | |
-| ownership | propreco | |
+| ownership | proprigo | posedo, proprietaĵo |
 | pointer (ptr) | deilo | adresmontrilo, indikilo, ejizilo, montrilo, nadlo, referenco |
 | program, software | elordono | programo, softvaro |
 | programming language | elordonalingvo | programlingvo |
