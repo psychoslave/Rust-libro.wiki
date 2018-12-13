@@ -2,7 +2,7 @@
 * [x] [book.toml](https://github.com/psychoslave/Rust-libro/blob/master/book.toml)
 * [x] <strike>Cargo.lock</strike> : Teknika datenujo, maltradukenda
 * [x] [Cargo.toml](https://github.com/psychoslave/Rust-libro/blob/master/Cargo.toml)
-* [x] [convert-quotes.sh](https://github.com/psychoslave/Rust-libro/blob/master/convert-quotes.sh]
+* [x] [convert-quotes.sh](https://github.com/psychoslave/Rust-libro/blob/master/convert-quotes.sh)
 * [ ] trpl04-01.dot
 * [ ] trpl04-02.dot
 * [ ] trpl04-03.dot
