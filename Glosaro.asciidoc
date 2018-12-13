@@ -26,6 +26,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | run time | rultempe | |
 | size | areo | amplekso, grando, mezuro |
 | stack | stako | |
+| syntax | disponigo | sintakso |
 | value | kiomo | statigo, gaŭĝigo, kalkuligo, komputigo, kvanto, nunigo, taksigo, valoro |
 | variable | kiomingo | statingo, variablo, variaĵo |
 | void | vaka | |
