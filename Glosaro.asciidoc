@@ -18,7 +18,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | immutable | daŭra | malvaria |
 | length (len) | longo | |
 | manage [memory] | estri | direkti, komandi, mastri | 
-| mutable | varia | | |
+| mutable | varia | |
 | nil, null [type] |vakua | | 
 | nil, null [value] | seniom | |
 | ownership | proprigo | posedo, proprietaĵo |
