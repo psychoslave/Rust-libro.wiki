@@ -19,7 +19,9 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | immutable | | fiksa, neŝanĝebla, nevaria, senŝanĝa |
 | length (len) | longo | |
 | manage [memory] | estri | direkti, komandi, mastri | 
+| method | kiomigo | metodo |
 | mutable | varia | |
+| namespace | nomujo | |
 | nil, null [type] |vakua | | 
 | nil, null [value] | seniom | |
 | operator | elkiomilo | operaciilo, operacianto, operatoro, operacileksemo, operacisigno, operacisimbolo |
