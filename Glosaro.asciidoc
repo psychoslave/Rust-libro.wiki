@@ -15,8 +15,10 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | directory | datenujaro | dosio, dosierujo |
 | file | datenujo | dosiero |
 | heap [memory] |  | akumulo, amaso, demetejo, dinamika memorareo, staplo |
+| immutable | daŭra | malvaria |
 | length (len) | longo | |
 | manage [memory] | estri | direkti, komandi, mastri | 
+| mutable | varia | | |
 | nil, null [type] |vakua | | 
 | nil, null [value] | seniom | |
 | ownership | proprigo | posedo, proprietaĵo |
