@@ -10,12 +10,13 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | allocate | asigni | okupi |
 | capacity | | kapacito? |
 | compile time | | gentempe |
+| const | daŭra | malvaria |
 | data | dateno | datumo |
 | developer | disvolvisto | |
 | directory | datenujaro | dosio, dosierujo |
 | file | datenujo | dosiero |
 | heap [memory] |  | akumulo, amaso, demetejo, dinamika memorareo, staplo |
-| immutable | daŭra | malvaria |
+| immutable | | fiksa, neŝanĝebla, nevaria, senŝanĝa |
 | length (len) | longo | |
 | manage [memory] | estri | direkti, komandi, mastri | 
 | mutable | varia | |
