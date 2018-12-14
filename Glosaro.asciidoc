@@ -24,6 +24,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | program, software | elordono | programo, softvaro |
 | programming language | elordonalingvo | programlingvo |
 | run time | rultempe | |
+| scope | trafejo | amplekso, disvastigo, envolvo, etendaĵo, trafpovo | 
 | size | areo | amplekso, grando, mezuro |
 | stack | stako | |
 | syntax | disponigo | sintakso |
