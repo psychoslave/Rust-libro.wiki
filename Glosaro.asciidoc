@@ -18,6 +18,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | heap [memory] |  | akumulo, amaso, demetejo, dinamika memorareo, staplo |
 | immutable | | fiksa, neŝanĝebla, nevaria, senŝanĝa |
 | length (len) | longo | |
+| literal | rektkiomo | |
 | manage [memory] | estri | direkti, komandi, mastri | 
 | method | kiomigo | metodo |
 | mutable | varia | |
