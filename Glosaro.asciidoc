@@ -8,6 +8,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 |=======
 | Angla termo (specifa kunteksto) | Elekta esperanta termo | Sinonimoj |
 | allocate | asigni | okupi |
+| blob | datumo |
 | capacity | | kapacito? |
 | compile time | | gentempe |
 | const | daŭra | malvaria |
