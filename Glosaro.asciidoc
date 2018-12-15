@@ -36,6 +36,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | stack | stako | |
 | store (place to keep something into memory) | Laŭ konteksto: enmemorigo, deponejo, memorejo, memoro, memorilo | storo (memorilo) |
 | syntax | disponigo | sintakso |
+| tree | ĉienaro | arbo |
 | value | kiomo | statigo, gaŭĝigo, kalkuligo, komputigo, kvanto, nunigo, taksigo, valoro |
 | variable | kiomingo | statingo, variablo, variaĵo |
 | void | vaka | |
