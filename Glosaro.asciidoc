@@ -16,6 +16,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | data | dateno | datumo |
 | developer | disvolvisto | |
 | directory | datenujaro | dosio, dosierujo |
+| drop (memory management function) | fini | ĵeti |
 | file | datenujo | dosiero |
 | hardcoded | rektkodita |
 | heap [memory] |  | akumulo, amaso, demetejo, dinamika memorareo, staplo |
