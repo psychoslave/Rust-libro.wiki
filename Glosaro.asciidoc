@@ -18,6 +18,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | file | datenujo | dosiero |
 | hardcoded | rektkodita |
 | heap [memory] |  | akumulo, amaso, demetejo, dinamika memorareo, staplo |
+| implementation | realigo |
 | immutable | | fiksa, neŝanĝebla, nevaria, senŝanĝa |
 | length (len) | longo | |
 | literal | rektkiomo | |
