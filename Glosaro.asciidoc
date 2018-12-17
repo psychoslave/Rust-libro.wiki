@@ -19,7 +19,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | directory | datenujaro | dosio, dosierujo |
 | drop (memory management function) | fini | ĵeti |
 | file | datenujo | dosiero |
-| hardcoded | rektkodita |
+| hardcoded | rektkodita | |
 | heap [memory] | staplo | akumulo, amaso, demetejo, dinamika memorareo |
 | implementation | realigo | |
 | immutable | | fiksa, neŝanĝebla, nevaria, senŝanĝa |
