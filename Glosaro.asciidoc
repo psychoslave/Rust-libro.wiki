@@ -25,7 +25,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | immutable | | fiksa, neŝanĝebla, nevaria, senŝanĝa |
 | initialization | ekuzu | inicado, pravalorizo |
 | length (len) | longo | |
-| literal | rektkiomo | |
+| literal | rektkiomo | senpera donaĵo, mema donaĵo, memaĵo |
 | manage [memory] | estri | direkti, komandi, mastri | 
 | method | kiomigo | metodo |
 | mutable | varia | |
