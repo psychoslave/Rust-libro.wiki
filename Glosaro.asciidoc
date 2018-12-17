@@ -11,6 +11,8 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | allocate | asigni | okupi |
 | blob | datumo | |
 | bug | difekto | cimo, fuŝo, miso, eraro |
+| byte (group of height bits) | okopo |
+| byte (undefined number of grouped bits) | iomopo |
 | capacity | enhaveco | kapablo, kapacito, povo |
 | compile time | | gentempe |
 | const | daŭra | malvaria |
