@@ -19,6 +19,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | const | daŭra | malvaria |
 | data | dateno | datumo |
 | developer | disvolvisto | |
+| deep copy | plena kopio | profunda kopio |
 | directory | datenujaro | dosio, dosierujo |
 | drop (memory management function) | fini | ĵeti |
 | file | datenujo | dosiero |
@@ -48,6 +49,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | resource | rimedo | risurco |
 | run time | rultempe | |
 | scope | trafejo | amplekso, disvastigo, envolvo, etendaĵo, trafpovo | 
+| shallow copy | skema kopio | ekstera kopio, malprofunda kopio, surfaca kopio |
 | size | areo | amplekso, grando, mezuro |
 | stack | stako | |
 | store (place to keep something into memory) | Laŭ konteksto: enmemorigo, deponejo, memorejo, memoro, memorilo | storo (memorilo) |
