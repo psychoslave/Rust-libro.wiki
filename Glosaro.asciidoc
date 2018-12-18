@@ -22,6 +22,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | deep copy | plena kopio | profunda kopio |
 | directory | datenujaro | dosio, dosierujo |
 | drop (memory management function) | fini | ĵeti |
+| feature | ivo | |
 | file | datenujo | dosiero |
 | (to) go out of scope | ekstrafebliĝi | |
 | hardcoded | rektkodita | |
