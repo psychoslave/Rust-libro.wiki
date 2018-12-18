@@ -26,7 +26,8 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | heap [memory] | staplo | akumulo, amaso, demetejo, dinamika memorareo |
 | implementation | realigo | |
 | immutable | | fiksa, neŝanĝebla, nevaria, senŝanĝa |
-| initialization | ekuzu | inicado, pravalorizo |
+| initialization | ekuzu | inicado, pravalorizo |
+| issue | atentindaĵo  | demando, eligo, koncerno, problemo |
 | length (len) | longo | |
 | literal | rektkiomo | senpera donaĵo, mema donaĵo, memaĵo |
 | manage [memory] | estri | direkti, komandi, mastri | 
