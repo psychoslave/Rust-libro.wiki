@@ -9,6 +9,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | Angla termo (specifa kunteksto) | Elekta esperanta termo | Sinonimoj |
 | Acquisition | akiro | |
 | allocate | asigni | okupi |
+| assign | alsigni | almeti, alskribi, atribui, cedi, transdoni, volorizi
 | blob | datumo | |
 | bug | difekto | cimo, fuŝo, miso, eraro |
 | byte (group of height bits) | okopo |
