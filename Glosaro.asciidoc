@@ -56,6 +56,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | store (place to keep something into memory) | Laŭ konteksto: enmemorigo, deponejo, memorejo, memoro, memorilo | storo (memorilo) |
 | syntax | disponigo | sintakso |
 | tree | ĉienaro | arbo |
+| tuple | opo | uplo |
 | value | kiomo | akiro, donaĵo, gaŭĝigo, kalkuligo, komputigo, kvanto, nunigo, statigo, taksigo, valoro |
 | variable | kiomingo | statingo, variablo, variaĵo |
 | void | vaka | |
