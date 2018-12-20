@@ -7,6 +7,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 [frame="topbot",options="header"]
 |=======
 | Angla termo (specifa kunteksto) | Elekta esperanta termo | Sinonimoj |
+| : (type spefifier prefix operator) | kiel | tipe |
 | Acquisition | akiro | |
 | allocate | asigni | okupi |
 | assign | alsigni | almeti, alskribi, atribui, cedi, transdoni, volorizi |
