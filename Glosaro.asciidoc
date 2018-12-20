@@ -49,7 +49,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | program, software | elordono | programo, softvaro |
 | programming language | elordonalingvo | programlingvo |
 | resource | rimedo | risurco |
-| return (value) |  | armi, doti, ekipi, garni, liveri, provizi, reen, retrodoni, returinigi, revenigi |
+| return (value) |  | adresi, aljuĝi, armi, doti, ekipi, garni, liveri, provizi, reen, retrodoni, returinigi, revenigi |
 | run time | rultempe | |
 | scope | trafejo | amplekso, disvastigo, envolvo, etendaĵo, trafpovo | 
 | shallow copy | skema kopio | ekstera kopio, malprofunda kopio, surfaca kopio |
@@ -62,5 +62,5 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | value | kiomo | akiro, donaĵo, gaŭĝigo, kalkuligo, komputigo, kvanto, nunigo, statigo, taksigo, valoro |
 | variable | kiomingo | statingo, variablo, variaĵo |
 | void | vaka | |
-| yield (value) | | cedi, eligi, generi, levi, liveri, doni, produkti, |
+| yield (value) | | avizi, cedi, doni, elflui, eligi, elpuŝi, generi, kaŭzi, levi, liveri, produkti, ŝpruci |
 |=======
