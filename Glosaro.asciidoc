@@ -50,7 +50,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | programming language | elordonalingvo | programlingvo |
 | require | | nepri |
 | resource | rimedo | risurco |
-| return (value) |  | adresi, aljuĝi, armi, doti, ekipi, garni, liveri, provizi, reen, retrodoni, returinigi, revenigi |
+| return (value) | adresi | adresi, aljuĝi, armi, doti, ekipi, garni, liveri, provizi, reen, retrodoni, returinigi, revenigi |
 | run time | rultempe | |
 | scope | trafejo | amplekso, disvastigo, envolvo, etendaĵo, trafpovo | 
 | shallow copy | skema kopio | ekstera kopio, malprofunda kopio, surfaca kopio |
