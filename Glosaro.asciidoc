@@ -35,7 +35,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | initialization | ekuzu | inicado, pravalorizo |
 | issue | atentindaĵo  | bileto, demando, eligo, koncerno, problemo |
 | length (len) | longo | |
-| literal | memaĵo | mema donaĵo, rektkiomo, rekta donaĵo, senpera donaĵo |
+| literal | memaĵo | donaĵo mem, rekta donaĵo, rektkiomo, senpera donaĵo |
 | manage [memory] | estri | direkti, komandi, mastri | 
 | method | kiomigo | metodo |
 | mutable | varia | |
