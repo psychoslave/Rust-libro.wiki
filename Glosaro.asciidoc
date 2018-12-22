@@ -27,6 +27,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | (to) enter into scope | ektrafebliĝi | |
 | feature | ivo | |
 | file | datenujo | dosiero |
+| function | | elaĵo, elstato, elvolvilo, funkcio, vekigilo, solvilo |
 | (to) go out of scope | fortrafebliĝi | |
 | hardcoded | rektkodita | |
 | heap [memory] | staplo | akumulo, amaso, demetejo, dinamika memorareo |
