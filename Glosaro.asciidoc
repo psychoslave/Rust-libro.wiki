@@ -62,6 +62,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | stack | stako | |
 | store (place to keep something into memory) | Laŭ konteksto: enmemorigo, deponejo, memorejo, memoro, memorilo | storo (memorilo) |
 | syntax | disponigo | sintakso |
+| transferring ownership | transdoni proprigon | transproprigi | 
 | tree | ĉienaro | arbo |
 | tuple | opo | uplo |
 | value | âjo | akiro, donaĵo, gaŭĝigo, kalkuligo, kiomo, komputigo, kvanto, nunigo, statigo, taksigo, valoro |
