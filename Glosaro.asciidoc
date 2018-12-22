@@ -1,6 +1,6 @@
 Tiu paĝo kunigas konvenciajn termajn tradukojn, kiuj estas uzita por harmonie traduki la plenan verkon. Bonvolu sekvi tiujn elektojn en viaj tradukoj.
 
-Ofte estas alternativaj uzeblaj termoj, kiuj estas tute valida. Estas bona referenci ilin tie, kaj ili eĉ povas esti libere uzitaj alieje, ekzemple en la biletoj. Sed en la libro, nur la elektitaj termoj devus aperi.
+Ofte estas alternativaj uzeblaj termoj, kiuj estas tute validaj. Estas bona referenci ilin tie, kaj ili eĉ povas esti libere uzitaj alieje, ekzemple en la atentindaĵoj. Sed en la libro, nur la elektitaj termoj devus aperi.
 
 Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli taŭga termo estos trovonta.
 
@@ -32,7 +32,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | implementation | realigo | |
 | immutable | | fiksa, neŝanĝebla, nevaria, senŝanĝa |
 | initialization | ekuzu | inicado, pravalorizo |
-| issue | atentindaĵo  | demando, eligo, koncerno, problemo |
+| issue | atentindaĵo  | bileto, demando, eligo, koncerno, problemo |
 | length (len) | longo | |
 | literal | memaĵo | mema donaĵo, rektkiomo, rekta donaĵo, senpera donaĵo |
 | manage [memory] | estri | direkti, komandi, mastri | 
