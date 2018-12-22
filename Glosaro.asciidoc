@@ -65,7 +65,8 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | transferring ownership | transdoni proprigon | transproprigi | 
 | tree | ĉienaro | arbo |
 | tuple | opo | uplo |
-| value | âjo | akiro, donaĵo, gaŭĝigo, kalkuligo, kiomo, komputigo, kvanto, nunigo, statigo, taksigo, valoro |
+| value (object asigned in memory) | âjo | akiro, donaĵo, gaŭĝigo, kalkuligo, kiomo, komputigo, kvanto, nunigo, statigo, taksigo, valoro |
+| (to) value (being equal to a cardinal number) | kiomi | kvanti, nombri | 
 | variable | aĵingo | kiomingo, statingo, variablo, variaĵo |
 | void | vaka | |
 | yield (value) | | avizi, cedi, doni, elflui, eligi, elpuŝi, generi, kaŭzi, levi, liveri, produkti, ŝpruci |
