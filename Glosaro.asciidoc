@@ -34,7 +34,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | initialization | ekuzu | inicado, pravalorizo |
 | issue | atentindaĵo  | demando, eligo, koncerno, problemo |
 | length (len) | longo | |
-| literal | rektkiomo | senpera donaĵo, mema donaĵo, memaĵo |
+| literal | memaĵo | mema donaĵo, rektkiomo, rekta donaĵo, senpera donaĵo |
 | manage [memory] | estri | direkti, komandi, mastri | 
 | method | kiomigo | metodo |
 | mutable | varia | |
@@ -61,8 +61,8 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | syntax | disponigo | sintakso |
 | tree | ĉienaro | arbo |
 | tuple | opo | uplo |
-| value | kiomo | akiro, donaĵo, gaŭĝigo, kalkuligo, komputigo, kvanto, nunigo, statigo, taksigo, valoro |
-| variable | kiomingo | statingo, variablo, variaĵo |
+| value | âjo | akiro, donaĵo, gaŭĝigo, kalkuligo, kiomo, komputigo, kvanto, nunigo, statigo, taksigo, valoro |
+| variable | aĵingo | kiomingo, statingo, variablo, variaĵo |
 | void | vaka | |
 | yield (value) | | avizi, cedi, doni, elflui, eligi, elpuŝi, generi, kaŭzi, levi, liveri, produkti, ŝpruci |
 |=======
