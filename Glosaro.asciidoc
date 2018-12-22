@@ -23,7 +23,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | developer | disvolvisto | |
 | deep copy | plena kopio | profunda kopio |
 | directory | datenujaro | dosio, dosierujo |
-| drop (element from memory) | forigi | ĉesi, ĉizi, demeti, elfaligi, ĵeti |
+| drop (element from memory) | forigi | ĉizi, demeti, elfaligi, ĵeti |
 | (to) enter into scope | ektrafebliĝi | |
 | feature | ivo | |
 | file | datenujo | dosiero |
