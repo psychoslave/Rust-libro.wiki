@@ -25,7 +25,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | drop (memory management function) | fini | ĵeti |
 | feature | ivo | |
 | file | datenujo | dosiero |
-| (to) go out of scope | ekstrafebliĝi | |
+| (to) go out of scope | fortrafebliĝi | |
 | hardcoded | rektkodita | |
 | heap [memory] | staplo | akumulo, amaso, demetejo, dinamika memorareo |
 | implementation | realigo | |
