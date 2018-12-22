@@ -16,6 +16,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | byte (group of height bits) | okopo | |
 | byte (undefined number of grouped bits) | iomopo | |
 | capacity | enhaveco | kapablo, kapacito, povo |
+| clean (memory management) | senrubigi | forviŝi, malplenigi, purigi, senrubigi |
 | closure | | buko, debaro, fermo |
 | compile time | | gentempe |
 | const | daŭra | malvaria |
