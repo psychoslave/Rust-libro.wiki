@@ -16,7 +16,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | bug | difekto | cimo, fuŝo, miso, eraro |
 | byte (group of height bits) | okopo | |
 | byte (undefined number of grouped bits) | iomopo | |
-| capacity | loko | enhaveco, kapablo, kapacito, povo |
+| capacity |  | enhaveco, kapablo, kapacito, loko, spaco, placo, povo, situo?, staro |
 | clean (memory management) | senrubigi | forviŝi, malplenigi, purigi, senrubigi |
 | closure | | buko, debaro, fermo |
 | compile time | | gentempe |
