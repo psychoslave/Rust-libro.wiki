@@ -20,6 +20,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | clean (memory management) | senrubigi | forviŝi, malplenigi, purigi, senrubigi |
 | closure | | buko, debaro, fermo |
 | compile time | | gentempe |
+| concurrency (execution) | kunrulo | akordo |
 | const | daŭra | malvaria |
 | data | dateno | datumo |
 | developer | disvolvisto | |
