@@ -20,6 +20,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | clean (memory management) | senrubigi | forviŝi, malplenigi, purigi, senrubigi |
 | closure | | buko, debaro, fermo |
 | compile time | | gentempe |
+| compiler | ruleblagenilo | generilo, kompililo, programtradukilo, tradukilo
 | concurrency (execution) | kunrulo | akordo |
 | const | daŭra | malvaria |
 | data | dateno | datumo |
@@ -51,6 +52,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | operating system | estrilo | mastruma sistemo, mastrumilo, operaciumo |
 | operator | elkiomilo | operaciilo, operacianto, operatoro, operacileksemo, operacisigno, operacisimbolo |
 | ownership | proprigo | posedo, proprietaĵo |
+| parallel | samtempa | paralela |
 | parameter | kunaĵingo | transvokato, transvokstato, opelstato (op-elstato), fontero/fontaro, fontingo, parametro, pasigo |
 | pointer (ptr) | deilo | adresmontrilo, indikilo, ejizilo, montrilo, nadlo, referenco |
 | pop-out (element from memory store) | elmemoriĝi | elklapi, ŝpruci |
