@@ -56,6 +56,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | pull request | kunŝatapeto | tirada peto |
 | program, software | elordono | programo, softvaro |
 | programming language | elordonalingvo | programlingvo |
+| representation (data model) | prezento | |
 | require | | nepri |
 | resource | rimedo | risurco |
 | return (value) | adresi | adresi, aljuĝi, armi, doti, ekipi, garni, liveri, provizi, reen, retrodoni, returinigi, revenigi |
