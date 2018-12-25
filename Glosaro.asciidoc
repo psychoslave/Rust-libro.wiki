@@ -37,6 +37,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | feature | ivo | |
 | file | datenujo | dosiero |
 | function | aĵigilo | donaĵa igilo, elstato, elvolvilo, funkcio, vekigilo, solvilo |
+| gatekeeper | gardilo |  pordega gardisto, pordogardisto |
 | (to) go out of scope | fortrafebliĝi | |
 | hardcoded | rektkodita | |
 | heap [memory] | staplo | akumulo, amaso, demetejo, dinamika memorareo |
