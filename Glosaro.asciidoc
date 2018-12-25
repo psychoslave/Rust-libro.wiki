@@ -29,7 +29,8 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | data | dateno | datumo |
 | developer | disvolvisto | |
 | deep copy | plena kopio | profunda kopio |
-| design (set of conceptual decisions guiding a project) | projekti | koncepti |
+| design (to establish conceptual decisions guiding a project architecture) | projekti | koncepti |
+| design (result of the previous process) | projekto | |
 | directory | datenujaro | dosio, dosierujo |
 | drop (element from memory) | forigi | ĉizi, demeti, elfaligi, ĵeti |
 | (to) enter into scope | ektrafebliĝi | |
