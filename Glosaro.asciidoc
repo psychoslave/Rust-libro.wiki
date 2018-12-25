@@ -24,6 +24,8 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | compiler | ruleblagenilo | generilo, kompililo, programtradukilo, tradukilo
 | concurrency (execution) | kunrulo | akordo |
 | const | daŭra | malvaria |
+| control (commanding a machine to perform actions) | stiri | |
+| control (mean of commanding a machine) | stirilo | | 
 | data | dateno | datumo |
 | developer | disvolvisto | |
 | deep copy | plena kopio | profunda kopio |
