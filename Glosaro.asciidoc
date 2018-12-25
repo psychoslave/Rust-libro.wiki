@@ -45,18 +45,20 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | implementation | realigo | |
 | immutable | | fiksa, neŝanĝebla, nevaria, senŝanĝa |
 | initialization | ekuzu | inicado, pravalorizo |
+| Integrated Development Environment (IDE) | elordonamedio | programada ĉirkaŭaĵo, programada medio  |
 | issue | atentindaĵo  | bileto, demando, eligo, koncerno, problemo |
 | length (len) | longo | |
 | lifetime (of an item) | traftuto | vivtempo |
 | literal | memaĵo | donaĵo mem, rekta donaĵo, rektkiomo, senpera donaĵo |
 | low level (close to the bare metal) | apud-icara | |
 | manage [memory] | estri | direkti, komandi, mastri | 
+| manager [sofware that coordinate some topic, like dependencies] | estrilo | |
 | method | kiomigo | metodo |
 | mutable | varia | |
 | namespace | nomujo | |
 | nil, null [type] |vakua | | 
 | nil, null [value] | seniom | |
-| operating system | estrilo | mastruma sistemo, mastrumilo, operaciumo |
+| operating system | sistemestrilo | mastruma sistemo, mastrumilo, operaciumo |
 | operator | elkiomilo | operaciilo, operacianto, operatoro, operacileksemo, operacisigno, operacisimbolo |
 | ownership | proprigo | posedo, proprietaĵo |
 | parallel | samtempa | paralela |
