@@ -52,6 +52,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | length (len) | longo | |
 | lifetime (of an item) | traftuto | vivtempo |
 | literal | memaĵo | donaĵo mem, rekta donaĵo, rektkiomo, senpera donaĵo |
+| lint | juĝi | |
 | low level (close to the bare metal) | apud-icara | |
 | manage [memory] | estri | direkti, komandi, mastri | 
 | manager [sofware that coordinate some topic, like dependencies] | estrilo | |
