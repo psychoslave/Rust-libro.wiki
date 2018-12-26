@@ -20,7 +20,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | clean (memory management) | senrubigi | forviŝi, malplenigi, purigi, senrubigi |
 | closure | | buko, debaro, fermo |
 | command line interface (CLI) | ordonĉerpa fasado | komandlinia interfaco | 
-| compile | | baki, kompili, generi, -gen/i, sintezi, programtraduki, transformi, transigi, | 
+| compile | | baki, gisi, kompili, kunfandi, generi, -gen/i, sintezi, programtraduki, transformi, transigi, | 
 | compile time | | gentempe |
 | compiler | ruleblagenilo | generilo, kompililo, programtradukilo, tradukilo |
 | concurrency (execution) | kunrulo | akordo |
