@@ -91,4 +91,5 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | variable | aĵingo | kiomingo, statingo, variablo, variaĵo |
 | void | vaka | |
 | yield (value) | | avizi, cedi, doni, elflui, eligi, elpuŝi, generi, kaŭzi, levi, liveri, produkti, ŝpruci |
+| zero-cost abstraction | nulkosta abstrakcio | |
 |=======
