@@ -20,6 +20,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | clean (memory management) | senrubigi | forviŝi, malplenigi, purigi, senrubigi |
 | closure | | buko, debaro, fermo |
 | command line interface (CLI) | ordonĉerpa fasado | komandlinia interfaco | 
+| compile | | kompili, generi, -gen/i, sintezi, programtraduki, transformi, transigi, | 
 | compile time | | gentempe |
 | compiler | ruleblagenilo | generilo, kompililo, programtradukilo, tradukilo |
 | concurrency (execution) | kunrulo | akordo |
@@ -30,7 +31,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | data | dateno | datumo |
 | developer | disvolvisto | |
 | deep copy | plena kopio | profunda kopio |
-| design (to establish conceptual decisions guiding a project architecture) | projekti | koncepti |
+| design (to establish conceptual decisions guiding a project architecture) | projekti | fasoni, koncepti |
 | design (result of the previous process) | projekto | |
 | directory | datenujaro | dosio, dosierujo |
 | drop (element from memory) | forigi | ĉizi, demeti, elfaligi, ĵeti |
