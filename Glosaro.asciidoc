@@ -46,6 +46,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | immutable | | fiksa, neŝanĝebla, nevaria, senŝanĝa |
 | initialization | ekuzu | inicado, pravalorizo |
 | Integrated Development Environment (IDE) | elordonamedio | programada ĉirkaŭaĵo, programada medio  |
+| internet of things | | aĵreto, aparatreto, objektreto, senulreto | 
 | issue | atentindaĵo  | bileto, demando, eligo, koncerno, problemo |
 | length (len) | longo | |
 | lifetime (of an item) | traftuto | vivtempo |
