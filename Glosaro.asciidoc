@@ -57,7 +57,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | low level (close to the bare metal) | apud-icara | |
 | manage [memory] | estri | direkti, komandi, mastri | 
 | manager [sofware that coordinate some topic, like dependencies] | estrilo | |
-| method | kiomigo | metodo |
+| method | propraĵigo | kiomigo, metodo |
 | mutable | varia | |
 | namespace | nomujo | |
 | nil, null [type] |vakua | | 
@@ -82,6 +82,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | size | areo | amplekso, grando, mezuro |
 | stack | stako | |
 | store (place to keep something into memory) | Laŭ konteksto: enmemorigo, deponejo, memorejo, memoro, memorilo | storo (memorilo) |
+| struct | | |
 | syntax | disponigo | sintakso |
 | transferring ownership | transdoni proprigon | transproprigi | 
 | tree | ĉienaro | arbo |
