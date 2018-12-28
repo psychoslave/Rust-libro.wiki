@@ -70,7 +70,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | pointer (ptr) | deilo | adresmontrilo, indikilo, ejizilo, montrilo, nadlo, referenco |
 | pop-out (element from memory store) | elmemoriĝi | elklapi, ŝpruci |
 | pull request | kunŝatapeto | tirada peto |
-| program, software | elordono | programo, softvaro |
+| program, software | elordono | maŝo (Aro da branĉoj, kiuj interkonektiĝas ĉe nodoj k formas fermitan cirkviton), programo, softvaro |
 | programming language | elordonalingvo | programlingvo |
 | representation (data model) | prezento | |
 | require | | nepri |
