@@ -82,7 +82,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | size | areo | amplekso, grando, mezuro |
 | stack | stako | |
 | store (place to keep something into memory) | Laŭ konteksto: enmemorigo, deponejo, memorejo, memoro, memorilo | storo (memorilo) |
-| struct | | aŭlo, briko, modli, skulpti, ŝirmaro, stukturo |
+| struct | | aŭlo, briko, modli, skulpti, ŝindo, ŝirmaro, stukturo |
 | syntax | disponigo | sintakso |
 | transferring ownership | transdoni proprigon | transproprigi | 
 | tree | ĉienaro | arbo |
