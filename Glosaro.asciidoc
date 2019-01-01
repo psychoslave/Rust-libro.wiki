@@ -36,6 +36,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | directory | datenujaro | dosio, dosierujo |
 | drop (element from memory) | forigi | ĉizi, demeti, elfaligi, ĵeti |
 | (to) enter into scope | ektrafebliĝi | |
+| enumeration | numerado | enumeracio |
 | feature | ivo | |
 | file | datenujo | dosiero |
 | function | aĵigilo | donaĵa igilo, elstato, elvolvilo, funkcio, vekigilo, solvilo |
