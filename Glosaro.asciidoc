@@ -43,6 +43,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | file | datenujo | dosiero |
 | function | aĵigilo | donaĵa igilo, elstato, elvolvilo, funkcio, vekigilo, solvilo |
 | gatekeeper | gardilo |  pordega gardisto, pordogardisto |
+| generic (programming facility) | ĝeneraligo | |
 | (to) go out of scope | fortrafebliĝi | |
 | hardcoded | rektkodita | |
 | hash (associative array) | hakujo | |
@@ -91,6 +92,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | store (place to keep something into memory) | Laŭ konteksto: enmemorigo, deponejo, memorejo, memoro, memorilo | storo (memorilo) |
 | struct | | aŭlo, briko, modli, skulpti, ŝindo, ŝirmaro, stukturo |
 | syntax | disponigo | sintakso |
+| trait | trajto | |
 | transferring ownership | transdoni proprigon | transproprigi | 
 | tree | ĉienaro | arbo |
 | tuple | opo | uplo |
