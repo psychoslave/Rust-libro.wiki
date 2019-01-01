@@ -45,6 +45,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | gatekeeper | gardilo |  pordega gardisto, pordogardisto |
 | (to) go out of scope | fortrafebliĝi | |
 | hardcoded | rektkodita | |
+| hash (associative array) | hakujo | |
 | heap [memory] | staplo | akumulo, amaso, demetejo, dinamika memorareo |
 | implementation | realigo | |
 | immutable | | fiksa, neŝanĝebla, nevaria, senŝanĝa |
@@ -53,6 +54,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | internet of things | | aĵreto, aparatreto, objektreto, senulreto | 
 | issue | atentindaĵo  | bileto, demando, eligo, koncerno, problemo |
 | length (len) | longo | |
+| library | elordonteko | biblioteko, librejo, programteko |
 | lifetime (of an item) | traftuto | vivtempo |
 | literal | memaĵo | donaĵo mem, rekta donaĵo, rektkiomo, senpera donaĵo |
 | linker (binder) | | bindilo, kunligilo, laĉilo |  
