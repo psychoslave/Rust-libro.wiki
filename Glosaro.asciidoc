@@ -8,6 +8,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 |=======
 | Angla termo (specifa kunteksto) | Elekta esperanta termo | Sinonimoj |
 | : (type specifier prefix operator) | kiel | tipige |
+| abstract programming interface (API) | uzivaro | |
 | Acquisition | akiro | |
 | allocate | asigni | okupi |
 | argument | kunaĵo | lokato, loko, kunvokato, kunvokstato |
