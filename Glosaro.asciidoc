@@ -54,6 +54,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | Integrated Development Environment (IDE) | elordonamedio | programada ĉirkaŭaĵo, programada medio  |
 | internet of things | | aĵreto, aparatreto, objektreto, senulreto | 
 | issue | atentindaĵo  | bileto, demando, eligo, koncerno, problemo |
+| iterator | sekvigilo  | iteraciilo, laŭciklilo |
 | length (len) | longo | |
 | library | elordonteko | biblioteko, librejo, programteko |
 | lifetime (of an item) | traftuto | vivtempo |
