@@ -28,6 +28,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | control (commanding a machine to perform actions) | stiri | |
 | control (mean of commanding a machine) | stirilo | | 
 | ecosystem | medisistemo | ekosistemo, platformo |
+| expression | esprimo | elvolvo |
 | data | dateno | datumo |
 | developer | disvolvisto | |
 | deep copy | plena kopio | profunda kopio |
