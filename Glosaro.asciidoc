@@ -63,7 +63,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | nil, null [type] |vakua | | 
 | nil, null [value] | seniom | |
 | operating system | sistemestrilo | mastruma sistemo, mastrumilo, operaciumo |
-| operator | elkiomilo | operaciilo, operacianto, operatoro, operacileksemo, operacisigno, operacisimbolo |
+| operator | elaĵilo | elkiomilo, operaciilo, operacianto, operatoro, operacileksemo, operacisigno, operacisimbolo |
 | ownership | proprigo | posedo, proprietaĵo |
 | parallel | samtempa | paralela |
 | parameter | kunaĵingo | transvokato, transvokstato, opelstato (op-elstato), fontero/fontaro, fontingo, parametro, pasigo |
