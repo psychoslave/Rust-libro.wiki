@@ -19,7 +19,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | byte (undefined number of grouped bits) | iomopo | |
 | capacity | areivo | amplekso, enhaveco, kapablo, kapacito, loko, spaco, placo, povo, situo?, staro |
 | clean (memory management) | senrubigi | forviŝi, malplenigi, purigi, senrubigi |
-| closure | | buko, debaro, fermo |
+| closure | fermo | buko, debaro, fermaĵo |
 | command line interface (CLI) | ordonĉerpa fasado | komandlinia interfaco | 
 | compile | transigi | baki, broki, enskatoligi, garni, gisi, kompili, kunfandi, kunstaki, generi, -gen/i, laĉi, ordi, peri, plekti, pretigi, programtraduki, rigi, sintezi, ŝosi, tili, transformi, transigi, translingvi | 
 | compile time | transigtempe | gentempe |
