@@ -33,6 +33,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | data | dateno | datumo |
 | developer | disvolvisto | |
 | deep copy | plena kopio | profunda kopio |
+| derivable trait | | derivebla trajto?, devena trajto |
 | design (to establish conceptual decisions guiding a project architecture) | projekti | fasoni, koncepti |
 | design (result of the previous process) | projekto | |
 | directory | datenujaro | dosio, dosierujo |
