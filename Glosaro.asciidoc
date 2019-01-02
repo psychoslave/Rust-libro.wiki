@@ -56,6 +56,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | internet of things | | aĵreto, aparatreto, objektreto, senulreto | 
 | issue | atentindaĵo  | bileto, demando, eligo, koncerno, problemo |
 | iterator | sekvigilo  | iteraciilo, laŭciklilo |
+| keyword | ĉeflekso | bazvorto, bazleksemo, ĉefleksemo, ĉefvorto, ĉeftermo, ĉeftermino, fondleksemo, fondvorto, bazsigno, pravorto, (evitinda) ŝlosilvorto |
 | length (len) | longo | |
 | library | elordonteko | biblioteko, librejo, programteko |
 | lifetime (of an item) | traftuto | vivtempo |
