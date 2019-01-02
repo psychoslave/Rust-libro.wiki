@@ -76,6 +76,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | operating system | sistemestrilo | mastruma sistemo, mastrumilo, operaciumo |
 | operator | elaĵilo | elkiomilo, operaciilo, operacianto, operatoro, operacileksemo, operacisigno, operacisimbolo |
 | ownership | proprigo | posedo, proprietaĵo |
+| panic | | paniki |
 | parallel | samtempa | paralela |
 | parameter | kunaĵingo | transvokato, transvokstato, opelstato (op-elstato), fontero/fontaro, fontingo, parametro, pasigo |
 | pointer (ptr) | deilo | adresmontrilo, indikilo, ejizilo, montrilo, nadlo, referenco |
