@@ -31,6 +31,8 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | ecosystem | medisistemo | ekosistemo, platformo |
 | expression | esprimo | elvolvo |
 | data | dateno | datumo |
+| debugger |  korektilo | erarserĉilo, ĝustigilo, sencimigilo, senfuŝilo, senmisilo |
+| debugging information | korekta informacio | |
 | developer | disvolvisto | |
 | deep copy | plena kopio | profunda kopio |
 | derivable trait | | derivebla trajto?, devena trajto |
