@@ -10,6 +10,7 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | : (type specifier prefix operator) | kiel | tipige |
 | abstract programming interface (API) | uzivaro | |
 | Acquisition | akiro | |
+| ahead-of-time compiled language | futransigita lingvo | |
 | allocate | asigni | okupi |
 | argument | kunaĵo | lokato, loko, kunvokato, kunvokstato |
 | assign | alsigni | almeti, alskribi, atribui, cedi, transdoni, volorizi |
