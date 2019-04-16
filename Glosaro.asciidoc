@@ -115,3 +115,17 @@ Termoj sufiksitaj kun "?" estas nuna ĉefa propono sed eble ŝanĝus se ajna pli
 | yield (value) | | avizi, cedi, doni, elflui, eligi, elpuŝi, generi, kaŭzi, levi, liveri, produkti, ŝpruci |
 | zero-cost abstraction | nulkosta abstrakcio | |
 |=======
+
+|=======
+| Angla termo (specifa kunteksto) | kongru-eksperimenta termo | 
+| value		| aĵo |
+| operator	| elaĵigilo |
+| operand	| elaĵigato |
+| operation	| elaĵigado |
+| variable	| aĵingo |
+| expression	| elaĵigo |
+| statement	| neniaĵigo |
+| function	| aĵigilo |
+| method	| siaĵigilo |
+facility	| instalaĵo |
+|=======
